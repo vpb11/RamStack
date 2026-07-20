@@ -5,9 +5,9 @@
   "private": true,
   "scripts": {
     "frontendDev": "cd frontend && bun run dev",
-    "frontendBuild": "cd frontend && bun run build",
-    "dev": "concurrently \"bun --watch index.ts\" \"bun run frontendBuild\"",
-    "build": "concurrently \"bun run frontendBuild\" \"bun index.ts\""
+    "build": "cd frontend && bun run build",
+    "dev": "concurrently \"bun --watch index.ts\" \"bun run frontendDev\"",
+    "start": "bun index.ts"
   },
   "devDependencies": {
     "@types/bun": "latest"
