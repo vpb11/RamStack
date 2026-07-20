@@ -1,0 +1,25 @@
+{
+  "name": "ramstack",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "frontendDev": "cd frontend && bun run dev",
+    "frontendBuild": "cd frontend && bun run build",
+    "dev": "concurrently \"bun --watch index.ts\" \"bun run frontendBuild\"",
+    "build": "concurrently \"bun run frontendBuild\" \"bun index.ts\""
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "concurrently": "^10.0.3",
+    "hono": "^4.12.31",
+    "tailwindcss": "^4.3.3",
+    "wouter": "^3.10.0"
+  }
+}
